@@ -1,3 +1,11 @@
+* {
+  font-size: 20%;
+}
+
+.reveal * {
+  font-size: 20%;
+}
+
 .reveal pre code {
   font-size: 20%;
 }
