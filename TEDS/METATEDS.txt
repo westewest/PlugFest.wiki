@@ -1,0 +1,23 @@
+<?xml version="1.0" encodeing="UTF-8"?>
+<MetaIdentificationTEDSDataBlock>
+	<manufacturer>Unknown</manufacturer>
+	<manufacturerId>109</manufacturerId>
+	<ModelNo>1A1</ModelNo>
+	<SerialNo>50</SerialNo>
+	<VersionCode>0.01</VersionCode>
+	<TEDSIdentificationHeader>1</TEDSIdentificationHeader>
+	<GloballyUniqueIdentifier>B827EBCAA5A1</GloballyUniqueIdentifier>
+	<OperationalTimeOut>0</OperationalTimeOut>
+	<SlowAccessTimeOut>0</SlowAccessTimeOut>
+	<SelfTestTime>0</SelfTestTime>
+	<NumberOfImplementedTransducerChannles>7</NumberOfImplementedTransducerChannles>
+</MetaIdentificationTEDSDataBlock>
+
+LLLLLLLL
+RRRRRR
+00000001 #TEDSID
+B827EBCAA5A1  #UUID
+00000000
+00000000
+00000000
+0007
